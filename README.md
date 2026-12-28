@@ -43,6 +43,13 @@ npm install
 npm run build
 ```
 
+## Develop in a Dev Container
+
+Open the repository in VS Code with the Dev Containers extension and choose
+**Reopen in Container**. The container uses Node.js 22 and runs `npm ci` when
+created. Run `npm test` to exercise the DuckDB provider, or press `F5` to build
+the extension and launch the Extension Development Host.
+
 ## Automated tests
 
 Run `npm test` to exercise the DuckDB provider with temporary databases and
